@@ -4,6 +4,6 @@
 English translation is not yet available
 
 # Français
-- [Minecraft-datas](./wiki/Home)
-- [Minecraft-datas Versions comparison](./wiki/FR_Minecraft-data-versions-comparison)
-- [Minecraft-datas API](./wiki/FR_Minecraft-data-API)
+- [Minecraft-datas](./Home)
+- [Minecraft-datas Versions comparison](./FR_Minecraft-data-versions-comparison)
+- [Minecraft-datas API](./FR_Minecraft-data-API)
