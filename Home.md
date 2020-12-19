@@ -1,1 +1,3 @@
-Welcome to the Minecraft-datas wiki!
+# English
+
+# Français
