@@ -1,9 +1,9 @@
-- [Home](wiki/Home)
+- [Home](./wiki/Home)
 
 # English
 English translation is not yet available
 
 # Français
-- [Minecraft-datas](wiki/Home-data)
-- [Minecraft-datas Versions comparison](wiki/FR_Minecraft-data-versions-comparison)
-- [Minecraft-datas API](wiki/FR_Minecraft-data-API)
+- [Minecraft-datas](./wiki/Home)
+- [Minecraft-datas Versions comparison](./wiki/FR_Minecraft-data-versions-comparison)
+- [Minecraft-datas API](./wiki/FR_Minecraft-data-API)
