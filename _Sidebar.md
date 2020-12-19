@@ -5,5 +5,5 @@ English translation is not yet available
 
 # Français
 - [Minecraft-datas](./Home)
-- [Minecraft-datas Versions comparison](./FR_Minecraft-data-versions-comparison)
-- [Minecraft-datas API](./FR_Minecraft-data-API)
+- [Minecraft-datas Versions comparison](./(Fr) Minecraft-datas Versions comparison)
+- [Minecraft-datas API](./(Fr) Minecraft-datas API)
