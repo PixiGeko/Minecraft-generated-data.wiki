@@ -1,5 +1,4 @@
-- [Minecraft datas](wiki/Changelog)
-  - [English](wiki/Changelog) 
-  - [Français](wiki/Changelog) 
-- [Minecraft datas versions comparison](wiki/Changelog)
-- [Minecraft datas API](wiki/Changelog)
+# Français
+
+# English
+English translation is not yet available
